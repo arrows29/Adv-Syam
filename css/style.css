@@ -27,3 +27,13 @@ body.disclaimer-locked>*:not(.disclaimer-gate){filter:blur(7px);-webkit-filter:b
 .contact-detail strong a{color:inherit;overflow-wrap:anywhere}.address-note{font-size:10px!important;color:#78818a!important;margin:5px 0 0!important;line-height:1.7}.map-link{display:flex;text-decoration:none;cursor:pointer;transition:filter .2s,transform .2s}.map-link:hover{filter:brightness(.97);transform:translateY(-2px)}.map-button{margin-top:24px}.hero-portrait,.about-photo img{max-width:100%}
 @media(max-width:760px){.contact-grid{gap:32px}.contact-detail{align-items:flex-start}.contact-detail>div{min-width:0}.contact-detail strong{overflow-wrap:anywhere;font-size:14px}.contact-info h2{font-size:34px}.map-placeholder{width:100%;min-height:300px}.map-button{width:100%;justify-content:space-between}.hero-portrait-wrap{width:100%}.portrait-frame{width:min(88%,420px)}.about-photo{width:100%;padding-left:14px}.about-photo img{height:auto;max-height:520px;object-fit:cover}.photo-tag{left:14px}.footer-main{grid-template-columns:1fr 1fr}.footer-main>div{min-width:0}}
 @media(max-width:420px){.container{width:calc(100% - 30px)}.brand small{font-size:7px}.brand-mark{font-size:32px}.hero h1{font-size:36px}.page-hero h1{font-size:37px}.contact-detail{gap:12px}.contact-detail>span{font-size:15px}.contact-detail strong{font-size:13px}.footer-main{gap:22px 14px}.footer-bottom{font-size:8px}}
+
+/* WhatsApp quick contact and live office map */
+.whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:80;display:flex;align-items:center;gap:9px;padding:12px 17px;border-radius:999px;background:#20b968;color:#fff;font:600 12px var(--sans);box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s,background .2s}
+.whatsapp-float:hover{background:#159b54;transform:translateY(-3px)}
+.wa-symbol{display:grid;place-items:center;width:23px;height:23px;border:2px solid #fff;border-radius:50%;font-size:13px;line-height:1}
+.map-embed-wrap{min-width:0}
+.office-map{display:block;width:100%;height:430px;border:0;filter:saturate(.82)}
+.map-embed-wrap .map-button{margin-top:16px}
+.map-coordinates{font-size:10px;color:#7c858e;letter-spacing:.04em}
+@media(max-width:760px){.whatsapp-float{right:15px;bottom:15px;padding:11px 14px;font-size:11px}.office-map{height:330px}}

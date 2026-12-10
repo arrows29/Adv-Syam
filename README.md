@@ -43,3 +43,9 @@ Verified phone, email, office address and Google Maps location are included in t
 - Navigation and footer year: `js/script.js`
 - Page content: each `.html` file
 - Profile image: `images/advocate-profile.webp`
+
+
+## Latest update
+- Profile and informational copy uses first-person wording (I / my).
+- WhatsApp link is enabled for +91 73563 77963 across all pages.
+- Contact page includes an embedded Google Map at 8.490380712743368, 76.94026038231493 and a direct Google Maps directions link.
