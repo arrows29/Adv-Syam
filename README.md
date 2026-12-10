@@ -27,13 +27,8 @@ No build tools are required.
 6. Wait for GitHub Pages to publish the site.
 
 ## Details intentionally left for later
-- Bar Council of Kerala enrolment number
-- Mobile / WhatsApp number
-- Professional email
-- Office address
-- Google Maps location
 
-These are shown as inactive placeholders and no invented contact details are used.
+Verified phone, email, office address and Google Maps location are included in the Contact page.
 
 ## Important before public launch
 - Confirm all profile facts, practice areas and service descriptions.
@@ -47,4 +42,4 @@ These are shown as inactive placeholders and no invented contact details are use
 - Main styling: `css/style.css`
 - Navigation and footer year: `js/script.js`
 - Page content: each `.html` file
-- Profile image: `images/advocate-profile.jpeg`
+- Profile image: `images/advocate-profile.webp`
